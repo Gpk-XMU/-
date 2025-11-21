@@ -1,0 +1,5 @@
+{
+  "name": "贝叶斯优化可视化工具",
+  "description": "一个交互式工具，用于直观理解贝叶斯优化、高斯过程和采集函数。",
+  "requestFramePermissions": []
+}
